@@ -1,0 +1,41 @@
+How to Run the JEEVA Application Manually
+
+To run the application, you need to open two separate terminal (PowerShell) windows. One will run the AI Backend, and the other will run the Web Dashboard.
+
+=========================================
+TERMINAL 1: Start the AI Backend
+=========================================
+1. Open a new PowerShell or Command Prompt window.
+2. Change the directory to the project folder:
+   cd C:\Users\vinod\Downloads\jeeva
+
+3. Activate the Python virtual environment:
+   .\venv\Scripts\Activate.ps1
+
+4. Move into the backend folder:
+   cd backend
+
+5. Start the FastAPI server using Uvicorn:
+   uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+(Leave this terminal open. It will turn on your webcam and start the AI engine on port 8000).
+
+=========================================
+TERMINAL 2: Start the Web Dashboard
+=========================================
+1. Open a SECOND PowerShell or Command Prompt window.
+2. Change the directory to the frontend folder:
+   cd C:\Users\vinod\Downloads\jeeva\frontend
+
+3. Start the Next.js development server:
+   npm run dev
+
+(Leave this terminal open as well. It runs the UI on port 3000).
+
+=========================================
+STEP 3: View the Application
+=========================================
+Once both terminals are running without errors, open your web browser (Chrome, Edge, etc.) and go to:
+http://localhost:3000
+
+To stop the application later, simply go to each terminal window and press CTRL + C.
